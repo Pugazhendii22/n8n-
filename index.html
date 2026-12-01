@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reel Library</title>
+  <meta name="description" content="Personal knowledge base built from Instagram reels." />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>🎬 Reel Library</h1>
+      <p class="sub"><span id="count">0</span> reels saved · everything Gemini extracted from the videos</p>
+      <div class="controls">
+        <input id="q" type="search" placeholder="Search titles, summaries, tags, tools…" autocomplete="off" />
+        <select id="cat"><option value="">All categories</option></select>
+        <select id="sort">
+          <option value="new">Newest first</option>
+          <option value="old">Oldest first</option>
+          <option value="az">A → Z</option>
+        </select>
+      </div>
+      <div id="chips" class="chips"></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="grid" class="grid"></div>
+    <p id="empty" class="empty" hidden>Nothing matches. Try a different search or category.</p>
+  </main>
+
+  <footer class="wrap">
+    <p>Built from <code>content/reels/*.md</code> · <a href="https://github.com/" id="repoLink">source on GitHub</a></p>
+  </footer>
+
+  <script type="module" src="/src/app.js"></script>
+</body>
+</html>
