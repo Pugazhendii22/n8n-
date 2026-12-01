@@ -25,7 +25,12 @@ for (const f of files) {
     duration: data.duration ?? null,
     language: data.language || '',
     tags: Array.isArray(data.tags) ? data.tags : [],
-    tools: Array.isArray(data.tools) ? data.tools : [],
+    key_points: Array.isArray(data.key_points) ? data.key_points : [],
+    tools: (Array.isArray(data.tools) ? data.tools : []).map(t => {
+      let u = String(t.url || '').trim();
+      if (u && !/^https?:\/\//i.test(u) && /^[\w-]+(\.[\w-]+)+/.test(u)) u = 'https://' + u;
+      return { ...t, name: t.name || '', type: t.type || '', url: u, why: t.why || '' };
+    }),
     repos: Array.isArray(data.repos) ? data.repos : [],
     tip: data.tip || '',
     confidence: data.confidence ?? null,
