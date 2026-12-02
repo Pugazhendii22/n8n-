@@ -3,7 +3,7 @@ title: "10 Ways Your App Gets Sued"
 category: marketing-business
 date: 2026-12-02T01:50:14.022Z
 author: "murphmaxxing"
-source_url: "https://www.instagram.com/reel/Dc1teXQSV43/?avpt=aG50cjN2bHc1Nnk1"
+source_url: "https://www.instagram.com/reel/Dc1teXQSV43/"
 short_code: "Dc1teXQSV43"
 duration: 36.22
 language: "en"
@@ -25,8 +25,7 @@ tools:
   - { name: "accessiBe", type: "saas", url: "", why: "Mentioned as a company fined $1M by FTC for claiming AI overlay makes sites compliant without proof." }
   - { name: "DoNotPay", type: "saas", url: "", why: "Mentioned as a company fined $193k for 'robot lawyer' claims without proof of AI." }
   - { name: "Operation AI Comply", type: "other", url: "", why: "Mentioned as an ongoing initiative related to AI compliance." }
-repos:
-  []
+repos: []
 tip: "Comment 'Sued' on the video to receive the full guide on how to fix these compliance issues and avoid legal troubles."
 ---
 
