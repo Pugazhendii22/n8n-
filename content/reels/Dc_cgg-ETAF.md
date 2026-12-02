@@ -3,7 +3,7 @@ title: "DeerFlow: Super-Smart Digital Assistant for Complex Tasks"
 category: ai-tools
 date: 2026-12-01T18:17:37.229Z
 author: "git.radar"
-source_url: "https://www.instagram.com/reel/Dc_cgg-ETAF/?fqnt=cG52NW90eG80N3h1"
+source_url: "https://www.instagram.com/reel/Dc_cgg-ETAF/"
 short_code: "Dc_cgg-ETAF"
 duration: 71.94
 language: "en"
@@ -36,8 +36,7 @@ tools:
   - { name: "Python", type: "programming-language", url: "", why: "Primary programming language used for DeerFlow, indicated by GitHub badges and caption." }
   - { name: "Node.js", type: "programming-language", url: "", why: "Another programming language used for DeerFlow, indicated by GitHub badges." }
   - { name: "BytePlus+", type: "other", url: "", why: "Developer of the InfoQuest toolset, integrated with DeerFlow." }
-repos:
-  []
+repos: []
 tip: "Visit the DeerFlow GitHub page to explore its features, documentation, and setup instructions, or try the one-line agent setup to get started quickly."
 ---
 
