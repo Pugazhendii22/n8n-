@@ -3,7 +3,7 @@ title: "Top 10 Claude / Codex design skills by stars"
 category: ui-ux
 date: 2026-12-02T02:02:27.926Z
 author: "brochbuilds"
-source_url: "https://www.instagram.com/reel/De2C0LADUkG/?fqnt=MTI3OTFqMDB1c2FzMA=="
+source_url: "https://www.instagram.com/reel/De2C0LADUkG/"
 short_code: "De2C0LADUkG"
 duration: 12.01
 language: "en"
@@ -17,8 +17,7 @@ key_points:
   - "Encourages viewers to comment SKILLS for the full list of ranked skills"
 tools:
   - { name: "nextlevelbuilder/ui-ux-pro-max-skill", type: "github-repo", url: "nextlevelbuilder/ui-ux-pro-max-skill", why: "Top ranked UI/UX design skill repository with 139k GitHub stars" }
-repos:
-  []
+repos: []
 tip: "Check out top-rated design skills on GitHub to streamline your UI/UX workflow with AI tools."
 ---
 
