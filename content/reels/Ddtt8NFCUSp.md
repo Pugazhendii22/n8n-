@@ -3,7 +3,7 @@ title: "MiroFish AI: Fact or Hype?"
 category: ai-tools
 date: 2026-12-01T18:25:15.822Z
 author: "itstundeanthony"
-source_url: "https://www.instagram.com/reel/Ddtt8NFCUSp/?lqvp=am0wamlhMjE1azl2"
+source_url: "https://www.instagram.com/reel/Ddtt8NFCUSp/"
 short_code: "Ddtt8NFCUSp"
 duration: 64.07
 language: "en"
@@ -25,8 +25,7 @@ tools:
   - { name: "LLM_BOOST_API_KEY", type: "other", url: "", why: "Used for LLM API integration, as shown in .env.example." }
   - { name: "Whisper", type: "python-package", url: "", why: "Mentioned as used for local video transcription in the creator's workflow." }
   - { name: "Claude", type: "saas", url: "", why: "Mentioned as used for generating PDFs and connecting to a MOOP tracker in the creator's workflow." }
-repos:
-  []
+repos: []
 tip: "Explore the MiroFish GitHub repository to understand its architecture and potentially adapt it for your own prediction tasks or contribute to its development."
 ---
 
