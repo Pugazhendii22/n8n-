@@ -1,35 +1,34 @@
 ---
 title: "12 SEO Fixes for Vibe Coded Apps"
 category: programming
-date: 2026-12-02T14:36:09.477Z
+date: 2026-12-02T14:36:29.682Z
 author: "sambutlerai"
 source_url: "https://www.instagram.com/reel/DgbI0g2I_1R/"
 short_code: "DgbI0g2I_1R"
 duration: 6.01
 language: "en"
 confidence: 1
-tags: [vibecoding, seo, webdev, claudecode, aitools]
-summary: "Vibe coded apps often miss essential SEO practices required for Google search indexing. This guide outlines 12 fundamental setup steps including meta descriptions, sitemaps, server-side rendering, and Search Console submission."
+tags: [seo, vibecoding, webdev, google-search-console, nextjs]
+summary: "This reel outlines 12 essential SEO fixes needed to get vibe-coded web applications indexed properly by Google. Key improvements include adding meta descriptions, sitemaps, server-side rendering, and submitting to Google Search Console."
 key_points:
-  - "Add unique page titles and meta descriptions for every route."
-  - "Generate a sitemap.xml and robots.txt file."
-  - "Use one H1 tag per page and add descriptive image alt text."
-  - "Implement server-side rendering (SSR) for proper crawling."
-  - "Configure Open Graph images and canonical tags."
-  - "Submit your web application to Google Search Console."
+  - "Ensure every page has a unique title and meta description."
+  - "Set up robots.txt, sitemap, and canonical tags."
+  - "Use server-side rendering (SSR) and a single H1 tag per page."
+  - "Add image alt text and Open Graph images for social sharing."
+  - "Optimize for mobile-friendly layouts and submit to Google Search Console."
 tools:
-  - { name: "Google Search Console", type: "saas", url: "", why: "Web service to submit sitemaps and check index status for Google Search." }
+  - { name: "Google Search Console", type: "saas", url: "", why: "Used to submit sitemaps and monitor search indexing for web applications." }
 repos:
   []
-tip: "Prompt Claude or Cursor to review your app's codebase against this 12-step SEO checklist to automatically generate sitemaps and meta tags."
+tip: "Audit your web app to ensure server-side rendering is enabled and submit your sitemap to Google Search Console for faster indexing."
 items_expected: 12
 items_found: 1
-items_kind: "tips"
+items_kind: "techniques"
 shown_commands:
   []
 ---
 
-Vibe coded apps often miss essential SEO practices required for Google search indexing. This guide outlines 12 fundamental setup steps including meta descriptions, sitemaps, server-side rendering, and Search Console submission.
+This reel outlines 12 essential SEO fixes needed to get vibe-coded web applications indexed properly by Google. Key improvements include adding meta descriptions, sitemaps, server-side rendering, and submitting to Google Search Console.
 
 ## Inventory (verbatim on-screen text)
 
@@ -38,7 +37,7 @@ Vibe coded apps often miss essential SEO practices required for Google search in
 - 02 📝 Meta Descriptions
 - 03 🗺️ A Sitemap
 - 04 🤖 robots.txt
-- 05 🧭 One H1 Per Page
+- 05 🧩 One H1 Per Page
 - 06 🖼️ Alt Text On Images
 - 07 🔗 Clean URLs
 - 08 ⚡ Server-Side Rendering
@@ -56,4 +55,4 @@ Vibe coded apps often miss essential SEO practices required for Google search in
 
 | Tool | Type | URL | Why it matters |
 | --- | --- | --- | --- |
-| Google Search Console | saas |  | Web service to submit sitemaps and check index status for Google Search. |
+| Google Search Console | saas |  | Used to submit sitemaps and monitor search indexing for web applications. |
