@@ -1,7 +1,7 @@
 ---
-title: "Turn AI Web Design Into Premium"
+title: "Transform AI Slop Into A $10K Hero Section"
 category: ui-ux
-date: 2026-12-02T02:02:19.331Z
+date: 2026-12-02T02:11:14.130Z
 author: "bolidesol"
 source_url: "https://www.instagram.com/reel/DgZgELsiI9g/"
 short_code: "DgZgELsiI9g"
@@ -9,17 +9,16 @@ duration: 80.36
 language: "en"
 confidence: 0.99
 tags: [webdesign, uidesign, aidesign, landingpage, designtips]
-summary: "This video exposes twenty common clichés of AI-generated websites and demonstrates how to transform a generic AI landing page into a premium $10,000 design in six easy steps. It highlights specific telltale signs like unnecessary arrows, pills, and interpuncts, replacing them with a monumental type scale, floating product overlays, studio lighting, and 60% negative space."
+summary: "This reel breaks down 20 common \"AI tells\" that instantly expose a website as generic AI-generated slop, and walks through a 6-step formula to rebuild it into a high-end $10K editorial design."
 key_points:
-  - "Identify and remove twenty common AI design tells like interpuncts, pills, and glowing background blobs."
-  - "Apply a monumental type scale edge-to-edge for a bold editorial layout."
-  - "Break the Z-axis by overlapping the hero product dead-center over the headline."
-  - "Use one directional key light with grounded shadows and 60% empty space."
-  - "Implement a frosted glass control dock and save motion for a single living hero moment."
+  - "Identifies 20 design clichés typical of AI website generation like interpuncts, eyebrow labels, and glowing blobs."
+  - "Shows how to transition from generic AI templates to clean editorial luxury."
+  - "Uses a 6-step premium design system: monumental typography, floating product shots, realistic lighting, and 60% negative space."
 tools:
-  - { name: "bolidesol", type: "saas", url: "https://bolidesol.com", why: "Branding and design studio providing the AI design audit and premium web redesign system." }
-repos: []
-tip: "Audit your landing page for AI clichés like pills above headlines, interpuncts between words, and glowing background blobs, then replace them with a single monumental font and generous negative space."
+  - { name: "Bolidesol", type: "saas", url: "https://bolidesol.com", why: "Design agency brand and platform sharing the AI design audit system." }
+repos:
+  []
+tip: "Audit your landing page for AI clichés like random interpuncts, pill badges above headers, and glowing background blobs, and replace them with generous negative space and monumental type scale."
 ---
 
-This video exposes twenty common clichés of AI-generated websites and demonstrates how to transform a generic AI landing page into a premium $10,000 design in six easy steps. It highlights specific telltale signs like unnecessary arrows, pills, and interpuncts, replacing them with a monumental type scale, floating product overlays, studio lighting, and 60% negative space.
+This reel breaks down 20 common "AI tells" that instantly expose a website as generic AI-generated slop, and walks through a 6-step formula to rebuild it into a high-end $10K editorial design.
