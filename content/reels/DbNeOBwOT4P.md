@@ -3,7 +3,7 @@ title: "Top 3 UI Libraries for Vibecodes"
 category: ui-ux
 date: 2026-12-02T01:49:43.626Z
 author: "animmaster_studio"
-source_url: "https://www.instagram.com/reel/DbNeOBwOT4P/?jplx=MTh4MjIzYXl2cDVoOA=="
+source_url: "https://www.instagram.com/reel/DbNeOBwOT4P/"
 short_code: "DbNeOBwOT4P"
 duration: 12.17
 language: "en"
@@ -18,8 +18,7 @@ tools:
   - { name: "Unlumen UI", type: "saas", url: "", why: "UI library for website components and design elements." }
   - { name: "Smooth UI", type: "saas", url: "", why: "Animated React components library built for shadcn/ui." }
   - { name: "Animaster Lib", type: "saas", url: "", why: "Comprehensive library for advanced web animations and UI effects." }
-repos:
-  []
+repos: []
 tip: "Explore Unlumen UI, Smooth UI, or Animaster Lib to add modern animations to your next web project."
 ---
 
