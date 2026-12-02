@@ -4,22 +4,35 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Reel Library</title>
-  <meta name="description" content="Personal knowledge base built from Instagram reels." />
+  <meta name="description" content="Personal knowledge base built from Instagram reels — tools, repos and tips extracted from the videos." />
+  <meta name="color-scheme" content="dark" />
   <link rel="stylesheet" href="/src/style.css" />
 </head>
 <body>
   <header>
     <div class="wrap">
-      <h1>🎬 Reel Library</h1>
-      <p class="sub"><span id="count">0</span> reels saved · everything Gemini extracted from the videos</p>
+      <div class="brand">
+        <h1>Reel Library</h1>
+      </div>
+      <p class="sub"><b id="count">0</b> reels saved · <b id="toolcount">0</b> tools · <b id="repocount">0</b> GitHub repos verified · extracted automatically with Gemini</p>
+
+      <div class="stats" id="stats"></div>
+
       <div class="controls">
-        <input id="q" type="search" placeholder="Search titles, summaries, tags, tools…" autocomplete="off" />
-        <select id="cat"><option value="">All categories</option></select>
-        <select id="sort">
+        <div class="searchbox">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+          </svg>
+          <input id="q" type="search" placeholder="Search titles, summaries, tags, tools…" autocomplete="off" aria-label="Search reels" />
+        </div>
+        <select id="cat" aria-label="Filter by category"><option value="">All categories</option></select>
+        <select id="sort" aria-label="Sort">
           <option value="new">Newest first</option>
           <option value="old">Oldest first</option>
           <option value="az">A → Z</option>
+          <option value="tools">Most tools</option>
         </select>
+        <span class="sub" style="margin:0;font-size:12.5px"><kbd>/</kbd> to search</span>
       </div>
       <div id="chips" class="chips"></div>
     </div>
@@ -27,12 +40,20 @@
 
   <main class="wrap">
     <div id="grid" class="grid"></div>
-    <p id="empty" class="empty" hidden>Nothing matches. Try a different search or category.</p>
+    <p id="empty" class="empty" hidden><span class="em">🔍</span>Nothing matches. Try a different search or category.</p>
   </main>
 
-  <footer class="wrap">
-    <p>Built from <code>content/reels/*.md</code> · <a href="https://github.com/" id="repoLink">source on GitHub</a></p>
+  <footer class="foot">
+    <p>Built from <code>content/reels/*.md</code> · <a href="https://github.com/Pugazhendii22/n8n-" id="repoLink" target="_blank" rel="noopener">source on GitHub</a></p>
+    <p style="margin-top:6px;opacity:.75">Link health checked against the live GitHub API. Broken links are shown, not hidden.</p>
   </footer>
+
+  <div class="cmdk" id="cmdk" role="dialog" aria-modal="true" aria-label="Quick search">
+    <div class="box">
+      <input id="cmdkq" type="search" placeholder="Jump to a reel…" autocomplete="off" />
+      <div class="hint"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+    </div>
+  </div>
 
   <script type="module" src="/src/app.js"></script>
 </body>
