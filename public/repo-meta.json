@@ -1,0 +1,176 @@
+{
+ "generated_at": "2026-12-03",
+ "repos": {
+  "AgriciDaniel/claude-cybersecurity": {
+   "exists": true,
+   "stars": 310
+  },
+  "DavidHDev/react-bits": {
+   "exists": true,
+   "stars": 53277
+  },
+  "GoPlusSecurity/agentguard": {
+   "exists": false,
+   "reason": "org exists (32 repos) but no agentguard repo"
+  },
+  "HKUDS/CLI-Anything": {
+   "exists": true,
+   "stars": 69895
+  },
+  "JCodesMore/ai-website-cloner-template": {
+   "exists": true,
+   "stars": 40323
+  },
+  "Leonxlnx/taste-skill": {
+   "exists": true,
+   "stars": 124652
+  },
+  "MiroFish/MiroFish": {
+   "exists": true,
+   "stars": 18
+  },
+  "Nutlope/hallmark": {
+   "exists": true,
+   "stars": 65129
+  },
+  "SawyerHood/dev-browser": {
+   "exists": true,
+   "stars": 6764
+  },
+  "agamm/claude-code-owasp": {
+   "exists": true,
+   "stars": 493
+  },
+  "anthropics/defending-code-reference-harness": {
+   "exists": true,
+   "stars": 7844
+  },
+  "apify/agent-skills": {
+   "exists": true,
+   "stars": 2532
+  },
+  "baidu/Unlimited-SVG": {
+   "corrected_from": "baidul/Unlimited-SVG",
+   "exists": true,
+   "stars": 1989
+  },
+  "baidul/Unlimited-SVG": {
+   "exists": false,
+   "reason": "l\u21921 misread; real repo is baidu/Unlimited-SVG"
+  },
+  "browser-use/browser-use": {
+   "exists": true,
+   "stars": 122585
+  },
+  "browserbase/skills": {
+   "exists": true,
+   "stars": 3761
+  },
+  "browserbase/stagehand": {
+   "exists": true,
+   "stars": 26229
+  },
+  "bytedance/deer-flow": {
+   "exists": true,
+   "stars": 86076
+  },
+  "cathrynlavery/diagram-design": {
+   "exists": true,
+   "stars": 77805
+  },
+  "cloudflare/security-audit-skill": {
+   "exists": true,
+   "stars": 81608
+  },
+  "codexstar69/bug-hunter": {
+   "exists": true,
+   "stars": 611
+  },
+  "czlonkowski/n8n-skills": {
+   "exists": true,
+   "stars": 6751
+  },
+  "darkroomengineering/lenis": {
+   "exists": true,
+   "stars": 17600
+  },
+  "firecrawl/firecrawl": {
+   "exists": true,
+   "stars": 215280
+  },
+  "ghostsecurity/skills": {
+   "exists": true,
+   "stars": 470
+  },
+  "google-labs-code/stitch-skills": {
+   "exists": true,
+   "stars": 15653
+  },
+  "greensock/GSAP": {
+   "exists": true,
+   "stars": 31698
+  },
+  "jakubkrehel/skills": {
+   "exists": true,
+   "stars": 13282
+  },
+  "kenryu42/cc-safety-net": {
+   "exists": true,
+   "stars": 2160
+  },
+  "lackeyjb/playwright-skill": {
+   "exists": true,
+   "stars": 3337
+  },
+  "microsoft/playwright-cli": {
+   "exists": true,
+   "stars": 15612
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "exists": true,
+   "stars": 157564
+  },
+  "open-mail/workspace": {
+   "exists": false,
+   "reason": "no such repo under any org/name variant"
+  },
+  "oso95/scroll-world": {
+   "exists": true,
+   "stars": 11324
+  },
+  "shinyobjectz/raea": {
+   "exists": true,
+   "stars": 5628
+  },
+  "tanviet12/vbsec": {
+   "exists": true,
+   "stars": 360
+  },
+  "tengbao/vanta": {
+   "exists": true,
+   "stars": 7473
+  },
+  "trailofbits/skills": {
+   "exists": true,
+   "stars": 8616
+  },
+  "tt-a1i/archify": {
+   "corrected_from": "tt-ali/archify",
+   "exists": true,
+   "stars": 102508
+  },
+  "tt-ali/archify": {
+   "exists": false,
+   "reason": "l\u21921 misread; real repo is tt-a1i/archify"
+  },
+  "vercel-labs/agent-browser": {
+   "exists": true,
+   "stars": 55147
+  },
+  "zarazhangrui/frontend-slides": {
+   "exists": true,
+   "stars": 33517
+  }
+ },
+ "source": "Agent Reach 1.6.1 github read + authenticated GitHub API"
+}
