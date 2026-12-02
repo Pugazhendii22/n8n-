@@ -3,7 +3,7 @@ title: "20 UI Tips to Fix App Design"
 category: ui-ux
 date: 2026-12-02T02:02:53.621Z
 author: "murphmaxxing"
-source_url: "https://www.instagram.com/reel/De-D3TxhKCs/?hvrq=MmFuZzBlaG5kd3E2"
+source_url: "https://www.instagram.com/reel/De-D3TxhKCs/"
 short_code: "De-D3TxhKCs"
 duration: 27.65
 language: "en"
@@ -16,8 +16,7 @@ key_points:
   - "Offers a Claude prompt via comments to automatically audit and implement these UX features."
 tools:
   - { name: "Claude", type: "saas", url: "", why: "AI assistant used to receive the design prompts for fixing app UI/UX." }
-repos:
-  []
+repos: []
 tip: "Comment \"UX\" on the reel or use an AI assistant to audit your web app for missing polish elements like skeleton loaders and command menus."
 ---
 
