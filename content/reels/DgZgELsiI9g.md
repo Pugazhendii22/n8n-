@@ -17,9 +17,8 @@ key_points:
   - "Use one directional key light with grounded shadows and 60% empty space."
   - "Implement a frosted glass control dock and save motion for a single living hero moment."
 tools:
-  - { name: "bolidesol", type: "saas", url: "bolidesol.com", why: "Branding and design studio providing the AI design audit and premium web redesign system." }
-repos:
-  []
+  - { name: "bolidesol", type: "saas", url: "https://bolidesol.com", why: "Branding and design studio providing the AI design audit and premium web redesign system." }
+repos: []
 tip: "Audit your landing page for AI clichés like pills above headlines, interpuncts between words, and glowing background blobs, then replace them with a single monumental font and generous negative space."
 ---
 
