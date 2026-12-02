@@ -14,10 +14,12 @@ for (const a of assets) {
   if (a.endsWith('.js') && a.startsWith('main')) js += txt;
 }
 const data = await readFile(join(root, 'public', 'data.json'), 'utf8');
+let meta = '{"repos":{}}';
+try { meta = await readFile(join(root, 'public', 'repo-meta.json'), 'utf8'); } catch {}
 html = html
   .replace(/<link[^>]+rel="modulepreload"[^>]*>/g, '')
   .replace(/<link[^>]+rel="stylesheet"[^>]*>/g, `<style>${css}</style>`)
   .replace(/<script type="module"[^>]*><\/script>/g, '')
-  .replace('</body>', `<script>window.__DATA__=${data};</script><script type="module">${js}</script></body>`);
+  .replace('</body>', `<script>window.__DATA__=${data};window.__REPO_META__=${meta};</script><script type="module">${js}</script></body>`);
 await writeFile(join(root, 'preview.html'), html);
 console.log('preview.html written');

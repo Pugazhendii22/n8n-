@@ -9,6 +9,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const reelsDir = join(root, 'content', 'reels');
 const outDir = join(root, 'public');
 
+const repoMeta = JSON.parse(await readFile(join(outDir, 'repo-meta.json'), 'utf8').catch(() => '{"repos":{}}'));
 const files = (await readdir(reelsDir).catch(() => [])).filter(f => f.endsWith('.md'));
 const reels = [];
 for (const f of files) {
@@ -40,5 +41,11 @@ for (const f of files) {
 }
 reels.sort((a, b) => String(b.date).localeCompare(String(a.date)));
 await mkdir(outDir, { recursive: true });
-await writeFile(join(outDir, 'data.json'), JSON.stringify({ generated_at: new Date().toISOString(), count: reels.length, reels }, null, 0));
+await writeFile(join(outDir, 'data.json'), JSON.stringify({
+  generated_at: new Date().toISOString(),
+  count: reels.length,
+  repo_verified: Object.values(repoMeta.repos || {}).filter(x => x.exists).length,
+  repo_broken: Object.values(repoMeta.repos || {}).filter(x => !x.exists).length,
+  reels
+}, null, 0));
 console.log(`build: ${reels.length} reel(s) → public/data.json`);

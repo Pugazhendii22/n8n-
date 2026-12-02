@@ -6,21 +6,34 @@
   <title>Reel · Reel Library</title>
   <link rel="stylesheet" href="/src/style.css" />
   <style>
-    .article{max-width:760px;margin:0 auto;padding:34px 0 60px}
-    .article h1{font-size:28px;margin:8px 0 12px}
-    .article h2,.article h3{font-size:18px;margin:24px 0 8px}
-    .article p,.article li{color:#c9ced6}
-    .article ul{padding-left:20px}
-    .article hr{border:0;border-top:1px solid var(--line);margin:26px 0}
-    .article table{width:100%;border-collapse:collapse;font-size:14px}
-    .article td,.article th{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left}
-    .back{font-size:14px}
+    .kp{list-style:none;padding-left:0;display:flex;flex-direction:column;gap:7px}
+    .kp li{position:relative;padding-left:16px}
+    .kp li::before{content:'';position:absolute;left:2px;top:9px;width:5px;height:5px;border-radius:50%;background:var(--accent);opacity:.55}
+    .article{max-width:800px;margin:0 auto;padding:30px 0 70px}
+    .article h1{font-size:30px;line-height:1.25;letter-spacing:-.5px;margin:14px 0 14px}
+    .article h2{font-size:12px;text-transform:uppercase;letter-spacing:.9px;color:var(--dim);
+      margin:34px 0 12px;font-weight:650}
+    .article p,.article li{color:var(--text2)}
+    .article ul{padding-left:18px}
+    .article hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+    .article .dim{color:var(--dim);font-size:13px}
+    .tbl{width:100%;border-collapse:collapse;font-size:14px}
+    .tbl th{font-size:11.5px;text-transform:uppercase;letter-spacing:.6px;color:var(--dim);
+      text-align:left;padding:0 10px 8px;font-weight:600}
+    .tbl td{border-top:1px solid var(--line);padding:10px;vertical-align:top}
+    .tbl tbody tr{transition:background 150ms ease}
+    .tbl tbody tr:hover{background:rgba(255,255,255,.02)}
+    .summary{font-size:15.5px;color:var(--text2)}
+    .pager{display:flex;justify-content:space-between;gap:14px;margin-top:36px;padding-top:20px;
+      border-top:1px solid var(--line);font-size:13.5px}
+    .back{font-size:13.5px;display:inline-flex;align-items:center;min-height:40px;color:var(--dim)}
+    .back:hover{color:var(--accent);text-decoration:none}
   </style>
 </head>
 <body>
   <main class="wrap article">
     <a class="back" href="/">← All reels</a>
-    <div id="body"><p class="sub">Loading…</p></div>
+    <div id="body"><div class="sk"><div class="b t"></div><div class="b s"></div><div class="b"></div></div></div>
   </main>
   <script type="module" src="/src/reel.js"></script>
 </body>
