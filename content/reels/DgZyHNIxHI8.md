@@ -3,7 +3,7 @@ title: "6 Types of Pop-ups and When to Use Them"
 category: ui-ux
 date: 2026-12-02T01:49:28.523Z
 author: "studiothreedot"
-source_url: "https://www.instagram.com/reel/DgZyHNIxHI8/?fqnt=MXd5MXdiN2puZzVlcA=="
+source_url: "https://www.instagram.com/reel/DgZyHNIxHI8/"
 short_code: "DgZyHNIxHI8"
 duration: 41.14
 language: "en"
@@ -20,8 +20,7 @@ key_points:
 tools:
   - { name: "3 DOT STUDIO", type: "other", url: "", why: "Author/brand of the content." }
   - { name: "TRACE DOT STUDIO", type: "other", url: "", why: "Author/brand of the content, also seen in the footer." }
-repos:
-  []
+repos: []
 tip: "When designing your next app or website, carefully select the pop-up type based on its intended purpose (e.g., critical decision, quick choice, confirmation) to ensure a seamless and intuitive user experience."
 ---
 
