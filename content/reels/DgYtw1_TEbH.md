@@ -3,7 +3,7 @@ title: "Raea: AI-Powered Video, 3D, and Game Engine"
 category: ai-tools
 date: 2026-12-01T17:39:39.423Z
 author: "github.wizard"
-source_url: "https://www.instagram.com/reel/DgYtw1_TEbH/?gwpx=MXVjeWlrMW9jdXZhZQ=="
+source_url: "https://www.instagram.com/reel/DgYtw1_TEbH/"
 short_code: "DgYtw1_TEbH"
 duration: 39.10
 language: "en"
@@ -55,8 +55,7 @@ tools:
   - { name: "Claude plugin", type: "extension", url: "", why: "A plugin for Claude to use raea skills." }
   - { name: "raea context PROJECT", type: "other", url: "", why: "Context for raea projects." }
   - { name: "docs/settings.md", type: "article", url: "", why: "Documentation file for raea settings." }
-repos:
-  []
+repos: []
 tip: "Install raea on your system and experiment by asking an AI agent (like Claude or ChatGPT) to generate a simple video composition or 3D scene."
 ---
 
