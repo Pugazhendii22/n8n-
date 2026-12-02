@@ -3,7 +3,7 @@ title: "Agent-Browser: AI Browser Automation on Autopilot"
 category: ai-tools
 date: 2026-12-02T01:47:39.924Z
 author: "seymourofdevin"
-source_url: "https://www.instagram.com/reel/DgaslmugnK4/?dmpr=Y2lqNTgwbDlxN2c2"
+source_url: "https://www.instagram.com/reel/DgaslmugnK4/"
 short_code: "DgaslmugnK4"
 duration: 49.48
 language: "en"
@@ -23,8 +23,7 @@ tools:
   - { name: "Puppeteer", type: "other", url: "", why: "A browser automation tool mentioned for comparison, which agent-browser claims to outperform." }
   - { name: "Selenium", type: "other", url: "", why: "A browser automation tool mentioned for comparison, which agent-browser claims to outperform." }
   - { name: "Browserbase", type: "other", url: "", why: "A browser automation tool mentioned for comparison, which agent-browser claims to outperform." }
-repos:
-  []
+repos: []
 tip: "Comment 'AGENT' on the original post to receive more information about the agent-browser tool."
 ---
 
