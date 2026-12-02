@@ -1,28 +1,26 @@
 ---
-title: "Kill AI Design Tells, Build Premium Websites"
+title: "6 Steps to Fix AI Landing Page Design"
 category: ui-ux
-date: 2026-12-01T17:46:24.320Z
+date: 2026-12-02T01:58:47.324Z
 author: "bolidesol"
 source_url: "https://www.instagram.com/reel/DgZgELsiI9g/"
 short_code: "DgZgELsiI9g"
 duration: 80.36
 language: "en"
 confidence: 1
-tags: [webdesign, uidesign, aidesign, landingpage, designtips, uiux, premiumdesign, css, typography]
-summary: "This reel demonstrates how to identify and eliminate common \"AI tells\" in website design, which often lead to generic and forgettable interfaces. It then showcases a six-step process to transform an AI-generated page into a premium, high-quality design, emphasizing unique typography, product presentation, lighting, and strategic use of space."
+tags: [ui-ux, webdesign, landingpage, aidesign, designtips]
+summary: "This video breaks down 20 overused design tropes ('AI tells') that make AI-generated websites instantly recognizable and generic. It then demonstrates a 6-step redesign workflow to transform an AI layout into a luxury, premium hero section."
 key_points:
-  - "AI-generated designs often feature common \"tells\" like generic icons, repetitive layouts, and bland typography."
-  - "These AI tells make a website look forgettable and lack a unique brand identity."
-  - "Premium design involves monumental typography, breaking the Z-axis with product placement, and realistic lighting/shadows."
-  - "Effective use of empty space (Swiss grid) and subtle UI elements like frosted glass docks enhance sophistication."
-  - "Strategic motion and unique hero moments elevate the user experience, moving beyond static AI-generated content."
-  - "Avoiding AI tells and applying premium design principles can transform a generic site into a high-value \"hero\" page."
+  - "Identify and eliminate common AI design tropes like excessive badges, sparkle icons, card layouts, and arbitrary italic highlights."
+  - "Use monumental edge-to-edge typography as a impactful backdrop."
+  - "Break the z-axis by floating central product images over big headlines with studio lighting and grounded shadows."
+  - "Apply Swiss grid principles with up to 60% negative space."
+  - "Consolidate cluttered action buttons into a single sleek, frosted glass dock."
 tools:
-  - { name: "bolidesol", type: "other", url: "", why: "The creator/brand sharing the design principles and offering the full system." }
-  - { name: "premium-hero.css", type: "other", url: "", why: "A CSS file shown with code snippets for implementing premium design elements." }
+  - { name: "Bolidesol", type: "saas", url: "https://bolidesol.com", why: "Creator studio and brand featured throughout the audit video." }
 repos:
   []
-tip: "Review your current website for common AI design tells like generic arrows on buttons, interpuncts, or \"card soup\" layouts, and experiment with monumental typography and strategic empty space to elevate its visual appeal."
+tip: "De-clutter your website hero section by removing arbitrary arrow icons, decorative pills, and background card borders to give your key content more negative space."
 ---
 
-This reel demonstrates how to identify and eliminate common "AI tells" in website design, which often lead to generic and forgettable interfaces. It then showcases a six-step process to transform an AI-generated page into a premium, high-quality design, emphasizing unique typography, product presentation, lighting, and strategic use of space.
+This video breaks down 20 overused design tropes ('AI tells') that make AI-generated websites instantly recognizable and generic. It then demonstrates a 6-step redesign workflow to transform an AI layout into a luxury, premium hero section.
