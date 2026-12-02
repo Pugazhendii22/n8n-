@@ -3,7 +3,7 @@ title: "Test Apps on 20 Phones with AI Agents"
 category: dev-tools
 date: 2026-12-02T01:47:53.024Z
 author: "buildwithneej"
-source_url: "https://www.instagram.com/reel/Dga0SrPzH68/?gwpx=MTNnaWhtNnJlMGZpeg=="
+source_url: "https://www.instagram.com/reel/Dga0SrPzH68/"
 short_code: "Dga0SrPzH68"
 duration: 27.77
 language: "en"
@@ -17,8 +17,7 @@ key_points:
   - "Runs on GitHub's free runners for public repositories"
 tools:
   - { name: "Mobile Agent Testers", type: "github-repo", url: "", why: "An open source tool that tests mobile apps on 20 different phones using AI agents." }
-repos:
-  []
+repos: []
 tip: "Comment MOBILE on the creator's post to get the repository link and run automated multi-device tests on your mobile app."
 ---
 
