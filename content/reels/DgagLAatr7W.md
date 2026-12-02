@@ -3,7 +3,7 @@ title: "Give Claude AI a Phone to Make Calls"
 category: ai-tools
 date: 2026-12-01T18:12:46.225Z
 author: "thealexyorgov"
-source_url: "https://www.instagram.com/reel/DgagLAatr7W/?avpt=MnZyM3h2ZTZlNmpl"
+source_url: "https://www.instagram.com/reel/DgagLAatr7W/"
 short_code: "DgagLAatr7W"
 duration: 36.92
 language: "en"
@@ -19,10 +19,9 @@ key_points:
   - "This allows for more interactive and proactive AI assistance, eliminating the need to constantly type and wait."
 tools:
   - { name: "Claude", type: "other", url: "", why: "The primary AI agent being enhanced with calling capabilities." }
-  - { name: "Bland", type: "saas", url: "bland.ai", why: "The service that provides the phone calling functionality for Claude." }
+  - { name: "Bland", type: "saas", url: "https://bland.ai", why: "The service that provides the phone calling functionality for Claude." }
   - { name: "Claude Code", type: "other", url: "", why: "The development environment or interface used to interact with and program Claude." }
-repos:
-  []
+repos: []
 tip: "Create a free account on Bland.ai and integrate it with Claude Code by following the provided commands, then instruct Claude to call your phone to test its new calling ability."
 ---
 
