@@ -3,7 +3,7 @@ title: "Test Your App for Bad Connections"
 category: dev-tools
 date: 2026-12-01T18:19:01.924Z
 author: "ryannaghib"
-source_url: "https://www.instagram.com/reel/DgUQQPguUja/?lqvp=dXJxbzVyamJlZHgz"
+source_url: "https://www.instagram.com/reel/DgUQQPguUja/"
 short_code: "DgUQQPguUja"
 duration: 21.94
 language: "en"
@@ -24,8 +24,7 @@ key_points:
   - "Handle push notifications that link to deleted or non-existent items."
 tools:
   - { name: "Browser Developer Tools (Network Tab)", type: "dev-tool", url: "", why: "Shown in the video as a way to simulate various network conditions like 'No throttling', 'Slow 4G', '3G', and 'Offline' for testing web applications or debugging mobile apps via remote debugging." }
-repos:
-  []
+repos: []
 tip: "Comment 'TEST' on the original reel to receive the full list of bad connection test scenarios, and use your browser's developer tools to simulate various network conditions (e.g., 3G, offline) to test your app's resilience."
 ---
 
