@@ -1,0 +1,26 @@
+{
+ "anthropics/skills": {
+  "exists": true,
+  "stars": 204523,
+  "name": "anthropics/skills"
+ },
+ "emilkowalski/apple-design": {
+  "exists": null,
+  "err": "NOT_FOUND"
+ },
+ "genieincodebottle/pqc-readiness-check": {
+  "exists": true,
+  "stars": 1,
+  "name": "genieincodebottle/pqc-readiness-check"
+ },
+ "nateherkai/scroll-craft": {
+  "exists": true,
+  "stars": 5746,
+  "name": "nateherkai/scroll-craft"
+ },
+ "obra/superpowers": {
+  "exists": true,
+  "stars": 333013,
+  "name": "obra/superpowers"
+ }
+}
