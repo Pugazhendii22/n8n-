@@ -1,0 +1,41 @@
+{
+ "agricidaniel/claude-seo": {
+  "exists": true,
+  "stars": 34862,
+  "name": "AgriciDaniel/claude-seo"
+ },
+ "aminforou/mcp-gsc": {
+  "exists": true,
+  "stars": 2352,
+  "name": "AminForou/mcp-gsc"
+ },
+ "anthropics/prompt-library": {
+  "exists": false,
+  "err": "NOT_FOUND"
+ },
+ "iannuttall/seo": {
+  "exists": true,
+  "stars": 674,
+  "name": "iannuttall/seo"
+ },
+ "paper-design/shaders": {
+  "exists": true,
+  "stars": 4112,
+  "name": "paper-design/shaders"
+ },
+ "pmndrs/react-three-fiber": {
+  "exists": true,
+  "stars": 34175,
+  "name": "pmndrs/react-three-fiber"
+ },
+ "rdev/liquid-glass-react": {
+  "exists": true,
+  "stars": 6879,
+  "name": "rdev/liquid-glass-react"
+ },
+ "ruucm/shadergradient": {
+  "exists": true,
+  "stars": 3346,
+  "name": "ruucm/shadergradient"
+ }
+}
