@@ -102,9 +102,12 @@ const BUTTONS = [
   ['Success state', 'Turns into a checkmark', `<button class="b" data-success>Success</button>`, 'succ'],
 ];
 const NEWBTN = [
-  ['Hold to confirm', 'Irreversible actions need friction, not a tap', 'hold'],
-  ['Disabled explains itself', 'Tap a grey button, get told why', 'disabled'],
-  ['Spring toggle', 'Physics-based, not a linear slide', 'toggle'],
+  ['Spinner, check', 'Button becomes a spinner, then a checkmark', 'spin'],
+  ['Hold to fill', 'Press and hold — progress fills the button', 'hold'],
+  ['Slide to confirm', 'Drag the knob to commit an irreversible action', 'slide'],
+  ['Shake on error', 'Red plus a shake, never colour alone', 'shake'],
+  ['Heart pop', 'Like bursts from the tap point', 'heart'],
+  ['Grows to screen', 'Button expands into the full-screen view', 'grow'],
 ];
 
 function buildNewButtons() {
@@ -113,60 +116,100 @@ function buildNewButtons() {
   let html = '';
   for (const [n, note, kind] of NEWBTN) {
     let body = '';
-    if (kind === 'hold') {
-      body = '<button class="holdbtn" data-hold><span class="fill"></span><span class="lbl">Hold to delete</span></button>';
-    } else if (kind === 'disabled') {
-      body = '<div style="position:relative"><button class="b dis" data-dis>Delete account</button>'
-           + '<div class="tip" data-tip hidden>Add a phone number first</div></div>';
-    } else {
-      body = '<button class="springtoggle" data-toggle aria-pressed="false"><span class="knob"></span></button>';
-    }
+    if (kind === 'spin') body = '<button class="b" data-spin><span class="lbl">Place order</span></button>';
+    if (kind === 'hold') body = '<button class="holdbtn" data-hold><span class="fill"></span><span class="lbl">Hold to delete</span></button>';
+    if (kind === 'slide') body = '<div class="slidebox" data-slide><span class="track-txt">Slide to pay $186</span><span class="knob">→</span></div>';
+    if (kind === 'shake') body = '<div class="shakefield" data-shake>wrong password</div>';
+    if (kind === 'heart') body = '<div class="heartzone" data-heart><button class="hb">♡</button></div>';
+    if (kind === 'grow') body = '<div class="growwrap" data-grow><button class="gb">Open</button><div class="gscreen">full screen</div></div>';
     html += '<div class="tile"><div class="stage" style="height:118px;padding:0 16px">' + body + '</div>'
           + '<div class="label">' + esc(n) + '</div><div class="note">' + esc(note) + '</div></div>';
   }
   host.innerHTML = html;
 
-  // hold to fill
+  // 1 spinner → check
+  document.querySelectorAll('[data-spin]').forEach(btn => {
+    btn.onclick = () => {
+      if (btn.dataset.busy) return;
+      btn.dataset.busy = '1';
+      const l = btn.querySelector('.lbl');
+      l.innerHTML = '<span class="spinner-inline"></span>';
+      setTimeout(() => { l.innerHTML = '<span style="color:#6ee7a8">✓ Done</span>';
+        setTimeout(() => { l.textContent = 'Place order'; delete btn.dataset.busy; }, 1200); }, 1100);
+    };
+  });
+  // 2 hold to fill
   document.querySelectorAll('[data-hold]').forEach(btn => {
-    const fill = btn.querySelector('.fill');
-    let raf = null, start = 0;
-    const DUR = 900;
+    const fill = btn.querySelector('.fill'), lbl = btn.querySelector('.lbl');
+    let raf = null, start = 0; const DUR = 900;
     const step = ts => {
       if (!start) start = ts;
       const p = Math.min((ts - start) / DUR, 1);
       fill.style.width = (p * 100) + '%';
       if (p < 1) raf = requestAnimationFrame(step);
-      else { btn.querySelector('.lbl').textContent = 'Deleted'; btn.style.borderColor = 'rgba(252,165,165,.7)'; }
+      else { lbl.textContent = 'Deleted'; btn.style.borderColor = 'rgba(252,165,165,.7)'; }
     };
-    const stop = () => {
-      if (raf) cancelAnimationFrame(raf);
-      raf = null; start = 0;
-      if (btn.querySelector('.lbl').textContent !== 'Deleted') {
-        fill.style.width = '0%';
-      }
-    };
+    const stop = () => { if (raf) cancelAnimationFrame(raf); raf = null; start = 0;
+      if (lbl.textContent !== 'Deleted') fill.style.width = '0%'; };
     btn.addEventListener('pointerdown', e => { e.preventDefault(); raf = requestAnimationFrame(step); });
     btn.addEventListener('pointerup', stop);
     btn.addEventListener('pointerleave', stop);
   });
-
-  // disabled + tooltip
-  document.querySelectorAll('[data-dis]').forEach(btn => {
-    const tip = btn.parentElement.querySelector('[data-tip]');
-    btn.addEventListener('click', () => {
-      tip.hidden = false;
-      clearTimeout(btn._t);
-      btn._t = setTimeout(() => { tip.hidden = true; }, 2400);
+  // 3 slide to confirm
+  document.querySelectorAll('[data-slide]').forEach(box => {
+    const knob = box.querySelector('.knob');
+    let dragging = false, x = 0, max = 0;
+    knob.addEventListener('pointerdown', e => {
+      e.preventDefault(); dragging = true; max = box.clientWidth - knob.offsetWidth - 6;
+      knob.setPointerCapture(e.pointerId);
     });
+    knob.addEventListener('pointermove', e => {
+      if (!dragging) return;
+      const r = box.getBoundingClientRect();
+      x = Math.max(0, Math.min(e.clientX - r.left - knob.offsetWidth / 2, max));
+      knob.style.transform = `translateX(${x}px)`;
+      knob.style.background = x > max * 0.85 ? 'var(--ok)' : '';
+    });
+    const end = () => {
+      if (!dragging) return; dragging = false;
+      if (x > max * 0.85) {
+        box.classList.add('done');
+        box.querySelector('.track-txt').textContent = 'Confirmed ✓';
+        knob.textContent = '✓';
+      } else { knob.style.transform = ''; }
+      x = 0;
+    };
+    knob.addEventListener('pointerup', end);
+    knob.addEventListener('pointercancel', end);
   });
-
-  // spring toggle
-  document.querySelectorAll('[data-toggle]').forEach(t => {
-    t.addEventListener('click', () => {
-      const on = t.getAttribute('aria-pressed') !== 'true';
-      t.setAttribute('aria-pressed', on ? 'true' : 'false');
-      t.classList.toggle('on', on);
-    });
+  // 4 shake on error
+  document.querySelectorAll('[data-shake]').forEach(el => {
+    el.onclick = () => { el.classList.remove('go'); void el.offsetWidth; el.classList.add('go'); };
+  });
+  // 5 heart pop
+  document.querySelectorAll('[data-heart]').forEach(zone => {
+    const hb = zone.querySelector('.hb');
+    hb.onclick = () => {
+      hb.textContent = '♥'; hb.classList.add('on');
+      for (let i = 0; i < 6; i++) {
+        const p = document.createElement('span');
+        p.className = 'particle';
+        p.textContent = '♥';
+        p.style.left = (20 + Math.random() * 40) + 'px';
+        p.style.animationDelay = (i * 40) + 'ms';
+        p.style.setProperty('--dx', (Math.random() * 60 - 30) + 'px');
+        zone.appendChild(p);
+        setTimeout(() => p.remove(), 900);
+      }
+      setTimeout(() => { hb.textContent = '♡'; hb.classList.remove('on'); }, 1400);
+    };
+  });
+  // 6 grows to screen
+  document.querySelectorAll('[data-grow]').forEach(w => {
+    w.querySelector('.gb').onclick = () => {
+      w.classList.toggle('open');
+      w.querySelector('.gscreen').textContent = w.classList.contains('open') ? 'full screen' : '';
+    };
   });
 }
 
