@@ -101,6 +101,75 @@ const BUTTONS = [
   ['Split reveal', 'Two labels split', `<button class="b split"><span class="l"><i>Split</i><i>Reveal</i></span></button>`, 'split'],
   ['Success state', 'Turns into a checkmark', `<button class="b" data-success>Success</button>`, 'succ'],
 ];
+const NEWBTN = [
+  ['Hold to confirm', 'Irreversible actions need friction, not a tap', 'hold'],
+  ['Disabled explains itself', 'Tap a grey button, get told why', 'disabled'],
+  ['Spring toggle', 'Physics-based, not a linear slide', 'toggle'],
+];
+
+function buildNewButtons() {
+  const host = document.getElementById('newbtngrid');
+  if (!host) return;
+  let html = '';
+  for (const [n, note, kind] of NEWBTN) {
+    let body = '';
+    if (kind === 'hold') {
+      body = '<button class="holdbtn" data-hold><span class="fill"></span><span class="lbl">Hold to delete</span></button>';
+    } else if (kind === 'disabled') {
+      body = '<div style="position:relative"><button class="b dis" data-dis>Delete account</button>'
+           + '<div class="tip" data-tip hidden>Add a phone number first</div></div>';
+    } else {
+      body = '<button class="springtoggle" data-toggle aria-pressed="false"><span class="knob"></span></button>';
+    }
+    html += '<div class="tile"><div class="stage" style="height:118px;padding:0 16px">' + body + '</div>'
+          + '<div class="label">' + esc(n) + '</div><div class="note">' + esc(note) + '</div></div>';
+  }
+  host.innerHTML = html;
+
+  // hold to fill
+  document.querySelectorAll('[data-hold]').forEach(btn => {
+    const fill = btn.querySelector('.fill');
+    let raf = null, start = 0;
+    const DUR = 900;
+    const step = ts => {
+      if (!start) start = ts;
+      const p = Math.min((ts - start) / DUR, 1);
+      fill.style.width = (p * 100) + '%';
+      if (p < 1) raf = requestAnimationFrame(step);
+      else { btn.querySelector('.lbl').textContent = 'Deleted'; btn.style.borderColor = 'rgba(252,165,165,.7)'; }
+    };
+    const stop = () => {
+      if (raf) cancelAnimationFrame(raf);
+      raf = null; start = 0;
+      if (btn.querySelector('.lbl').textContent !== 'Deleted') {
+        fill.style.width = '0%';
+      }
+    };
+    btn.addEventListener('pointerdown', e => { e.preventDefault(); raf = requestAnimationFrame(step); });
+    btn.addEventListener('pointerup', stop);
+    btn.addEventListener('pointerleave', stop);
+  });
+
+  // disabled + tooltip
+  document.querySelectorAll('[data-dis]').forEach(btn => {
+    const tip = btn.parentElement.querySelector('[data-tip]');
+    btn.addEventListener('click', () => {
+      tip.hidden = false;
+      clearTimeout(btn._t);
+      btn._t = setTimeout(() => { tip.hidden = true; }, 2400);
+    });
+  });
+
+  // spring toggle
+  document.querySelectorAll('[data-toggle]').forEach(t => {
+    t.addEventListener('click', () => {
+      const on = t.getAttribute('aria-pressed') !== 'true';
+      t.setAttribute('aria-pressed', on ? 'true' : 'false');
+      t.classList.toggle('on', on);
+    });
+  });
+}
+
 function buildButtons() {
   $('#btngrid').innerHTML = BUTTONS.map(([n, note, html]) => `
     <div class="tile">
@@ -468,7 +537,7 @@ function buildDetails() {
 
 /* ---------------- boot ---------------- */
 async function init() {
-  buildText(); buildButtons(); buildTabs(); buildMotion();
+  buildText(); buildButtons(); buildNewButtons(); buildTabs(); buildMotion();
   buildDropdown(); buildForm(); buildPopups(); buildSystems(); buildDetails();
 
   // click a stage to replay its animations
@@ -481,11 +550,11 @@ async function init() {
     });
   });
 
-  const jump = [['text', 'Text'], ['buttons', 'Buttons'], ['tabs', 'Tabs'], ['motion', 'Motion'],
+  const jump = [['text', 'Text'], ['buttons', 'Buttons'], ['buttons-new', 'New'], ['tabs', 'Tabs'], ['motion', 'Motion'],
     ['components', 'Components'], ['systems', 'Systems'], ['extra', 'Details']];
   $('#jump').innerHTML = jump.map(([id, n]) => `<a href="#${id}">${n}</a>`).join('');
 
-  $('#dcount').textContent = TEXT.length + BUTTONS.length + TABS.length + MOTION.length + 8;
+  $('#dcount').textContent = TEXT.length + BUTTONS.length + NEWBTN.length + TABS.length + MOTION.length + 8;
   try {
     const d = await (await fetch('/data.json', { cache: 'no-cache' })).json();
     $('#rcount').textContent = d.count || 0;

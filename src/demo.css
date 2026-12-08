@@ -230,7 +230,8 @@ h1{font-size:34px;letter-spacing:-.8px;margin:14px 0 0;font-weight:660}
 /* expanding label */
 .exlabel button{flex:0 0 46px;transition:flex .3s var(--ease),background .3s}
 .exlabel button.on{flex:1 1 auto;background:rgba(125,211,252,.12);color:var(--accent)}
-.exlabel .lb{max-width:0;overflow:hidden;opacity:0;font-size:12px;font-weight:600;
+.tabbar .lb{display:none}
+.exlabel .lb{display:inline-block;max-width:0;overflow:hidden;opacity:0;font-size:12px;font-weight:600;
   transition:max-width .3s var(--ease),opacity .2s,margin .3s}
 .exlabel button.on .lb{max-width:90px;opacity:1;margin-left:6px}
 .exlabel button{display:flex;align-items:center;justify-content:center;gap:0}
@@ -430,3 +431,24 @@ form input.ok{border-color:var(--ok)}
 .sp-delay{animation:spdelay 2.4s linear infinite}
 @keyframes sp{to{transform:rotate(360deg)}}
 @keyframes spdelay{0%,12%{transform:rotate(0);opacity:0}13%{opacity:1}100%{transform:rotate(360deg);opacity:1}}
+
+/* --- from reel Dgp_nxgSOdu: 11 app buttons --- */
+.holdbtn{position:relative;height:44px;width:150px;border-radius:10px;overflow:hidden;
+  background:var(--panel2);border:1px solid var(--line-hi);color:var(--text);font:inherit;
+  font-size:12.5px;font-weight:600;cursor:pointer;display:grid;place-items:center;user-select:none;
+  touch-action:none;transition:border-color .2s}
+.holdbtn .fill{position:absolute;left:0;top:0;bottom:0;width:0;background:rgba(252,165,165,.55);
+  transition:width .06s linear}
+.holdbtn .lbl{position:relative;z-index:1}
+.holdbtn:active{border-color:rgba(252,165,165,.7)}
+.b.dis{opacity:.45;cursor:not-allowed;width:150px}
+.b.dis:hover{transform:none}
+.tip{position:absolute;left:0;right:0;top:calc(100% + 8px);background:#232a32;border:1px solid var(--line-hi);
+  border-radius:9px;padding:8px 10px;font-size:11.5px;color:var(--text2);z-index:30;
+  animation:tin .2s var(--ease) both;text-align:center}
+.springtoggle{width:56px;height:32px;border-radius:999px;background:var(--panel2);
+  border:1px solid var(--line-hi);position:relative;cursor:pointer;transition:background .25s var(--ease)}
+.springtoggle .knob{position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;
+  background:var(--dim);transition:transform .42s cubic-bezier(.34,1.7,.5,1),background .25s}
+.springtoggle.on{background:rgba(110,231,168,.16);border-color:rgba(110,231,168,.45)}
+.springtoggle.on .knob{transform:translateX(24px);background:var(--ok)}
