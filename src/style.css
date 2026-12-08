@@ -44,6 +44,12 @@ header{
 }
 .brand{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 h1{margin:0;font-size:30px;letter-spacing:-.6px;font-weight:650}
+.navlinks{margin-left:auto;display:flex;gap:8px}
+.navlinks a{display:inline-flex;align-items:center;min-height:34px;padding:5px 13px;border-radius:999px;
+  background:var(--panel2);border:1px solid var(--line);color:var(--dim);font-size:13px;
+  transition:all var(--dur) var(--ease)}
+.navlinks a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.navlinks a:active{transform:scale(.97)}
 .sub{margin:8px 0 0;color:var(--dim);font-size:14px}
 .sub b{color:var(--text2);font-weight:600}
 

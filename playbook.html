@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UI Design Playbook · Reel Library</title>
+  <meta name="description" content="Every UI rule from the reel library, distilled and sourced." />
+  <meta name="color-scheme" content="dark" />
+  <link rel="stylesheet" href="/src/style.css" />
+  <style>
+    .pb{max-width:820px;margin:0 auto;padding:26px 0 70px}
+    .pb h1{font-size:32px;letter-spacing:-.7px;margin:10px 0 18px}
+    .pb h2{font-size:12px;text-transform:uppercase;letter-spacing:.9px;color:var(--dim);
+      margin:38px 0 12px;font-weight:650}
+    .pb h3{font-size:16px;margin:22px 0 8px}
+    .pb p,.pb li{color:var(--text2)}
+    .pb table{width:100%;border-collapse:collapse;font-size:13.5px;margin:12px 0}
+    .pb th{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--dim);
+      text-align:left;padding:0 10px 8px;font-weight:600}
+    .pb td{border-top:1px solid var(--line);padding:9px 10px;vertical-align:top}
+    .pb code{font-size:12px}
+    .pb blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:6px 0 6px 14px;color:var(--dim)}
+    .pb hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+    .pb input[type=checkbox]{margin-right:7px;accent-color:#6ee7a8}
+    .pb ul{list-style:none;padding-left:0}
+    .pb ul li{position:relative;padding-left:18px;margin:7px 0}
+    .pb ul li::before{content:'';position:absolute;left:3px;top:9px;width:5px;height:5px;
+      border-radius:50%;background:var(--accent);opacity:.55}
+    .pb a[href^="https://www.instagram"]{color:var(--dim)}
+    .back{font-size:13.5px;display:inline-flex;align-items:center;min-height:40px;color:var(--dim)}
+    .back:hover{color:var(--accent);text-decoration:none}
+    .pbnav{display:flex;gap:14px;font-size:13.5px;color:var(--dim);margin-bottom:8px}
+  </style>
+</head>
+<body>
+  <main class="wrap pb">
+    <div class="pbnav"><a class="back" href="/">← Library</a><a class="back" href="/demo.html">Demos →</a></div>
+    <div id="pb"><div class="sk"><div class="b t"></div><div class="b s"></div><div class="b"></div></div></div>
+  </main>
+  <script type="module" src="/src/playbook.js"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Demos · Reel Library</title>
+  <meta name="description" content="Live, inspectable examples of every UI pattern in the reel library." />
+  <meta name="color-scheme" content="dark" />
+  <link rel="stylesheet" href="/src/demo.css" />
+</head>
+<body>
+  <header class="dhead">
+    <div class="wrap">
+      <nav class="dnav">
+        <a href="/">← Reel Library</a>
+        <span class="sep">/</span>
+        <span>Demos</span>
+        <a class="right" href="/playbook.html">Playbook ↗</a>
+      </nav>
+      <h1>See it, don't read it</h1>
+      <p class="sub">Every pattern below is a working example, taken from the reels and built to the exact
+        numbers they give. Hover or tap a tile to replay. <b id="dcount">0</b> demos from
+        <b id="rcount">0</b> reels.</p>
+      <div class="jump" id="jump"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap sec" id="text">
+      <div class="sech">
+        <h2>Text animations</h2>
+        <p class="src">Reel <a href="https://www.instagram.com/reel/DgoQJnxt4pA/" target="_blank" rel="noopener">“18 Text Animations in 18 Seconds”</a> · all 18, live</p>
+      </div>
+      <div class="grid-tex" id="textgrid"></div>
+    </section>
+
+    <section class="wrap sec" id="buttons">
+      <div class="sech">
+        <h2>Button microinteractions</h2>
+        <p class="src">Reel <a href="https://www.instagram.com/reel/Dga3K5OOVMF/" target="_blank" rel="noopener">“12 Creative Button Microinteractions”</a> · hover, click, and hold</p>
+      </div>
+      <div class="grid-btn" id="btngrid"></div>
+    </section>
+
+    <section class="wrap sec" id="tabs">
+      <div class="sech">
+        <h2>Tab bar patterns</h2>
+        <p class="src">Reel <a href="https://www.instagram.com/reel/DgfMAIwB8er/" target="_blank" rel="noopener">“Six Tab Bar Microinteraction Patterns”</a> · click the icons</p>
+      </div>
+      <div class="grid-tabs" id="tabgrid"></div>
+    </section>
+
+    <section class="wrap sec" id="motion">
+      <div class="sech">
+        <h2>Motion rules</h2>
+        <p class="src">Reel <a href="https://www.instagram.com/reel/DgbObsDB4NV/" target="_blank" rel="noopener">“10 Niche Animation Hacks”</a> · the exact numbers, applied</p>
+      </div>
+      <div class="grid-motion" id="motiongrid"></div>
+    </section>
+
+    <section class="wrap sec" id="components">
+      <div class="sech">
+        <h2>Components that behave</h2>
+        <p class="src">Dropdown <a href="https://www.instagram.com/reel/Df6mfAgiHBz/" target="_blank" rel="noopener">[Df6mfAgiHBz]</a> ·
+          forms <a href="https://www.instagram.com/reel/DgjztsLg4td/" target="_blank" rel="noopener">[DgjztsLg4td]</a> ·
+          popups <a href="https://www.instagram.com/reel/DgZyHNIxHI8/" target="_blank" rel="noopener">[DgZyHNIxHI8]</a></p>
+      </div>
+      <div class="two">
+        <div class="panel">
+          <h3>Dropdown — 5 rules</h3>
+          <p class="hint">48px trigger · flips up near the bottom · ↑↓ Enter Esc · search filter at 10+ · 150ms</p>
+          <div id="dropdownDemo"></div>
+        </div>
+        <div class="panel">
+          <h3>Form — validate on blur</h3>
+          <p class="hint">Error appears when you leave the field, clears the moment it's fixed. Never waits for submit.</p>
+          <form id="formDemo" novalidate>
+            <label>Email <input name="email" type="email" placeholder="you@example.com" /></label>
+            <label>Password <input name="password" type="password" placeholder="at least 8 characters" /></label>
+            <button type="submit" class="btn-save">Create account</button>
+          </form>
+        </div>
+      </div>
+      <div class="panel" style="margin-top:18px">
+        <h3>Six popup types — match type to intent</h3>
+        <p class="hint">Modal for irreversible · bottom sheet for quick mobile choices · toast to confirm · popover for detail · drawer for filters · takeover for onboarding.</p>
+        <div class="poprow" id="poprow"></div>
+      </div>
+    </section>
+
+    <section class="wrap sec" id="systems">
+      <div class="sech">
+        <h2>Systems: spacing, colour, dark mode</h2>
+        <p class="src">8px scale <a href="https://www.instagram.com/reel/DgjscSVBsYs/" target="_blank" rel="noopener">[DgjscSVBsYs]</a> ·
+          60-30-10 + shades <a href="https://www.instagram.com/reel/DfhslhKNWwE/" target="_blank" rel="noopener">[DfhslhKNWwE]</a>
+          <a href="https://www.instagram.com/reel/Dgjwii9OSTr/" target="_blank" rel="noopener">[Dgjwii9OSTr]</a> ·
+          dark mode <a href="https://www.instagram.com/reel/Dgayat5pgPa/" target="_blank" rel="noopener">[Dgayat5pgPa]</a></p>
+      </div>
+      <div class="two">
+        <div class="panel" id="spacingDemo"></div>
+        <div class="panel" id="colorDemo"></div>
+      </div>
+      <div class="panel" style="margin-top:18px" id="darkDemo"></div>
+    </section>
+
+    <section class="wrap sec" id="extra">
+      <div class="sech">
+        <h2>Details that matter</h2>
+        <p class="src">Scroll traps <a href="https://www.instagram.com/reel/DgktqaZRr5l/" target="_blank" rel="noopener">[DgktqaZRr5l]</a> ·
+          folder tabs <a href="https://www.instagram.com/reel/Dgncu2YCZOm/" target="_blank" rel="noopener">[Dgncu2YCZOm]</a> ·
+          safe triangle <a href="https://www.instagram.com/reel/Dgj_K1QPNfu/" target="_blank" rel="noopener">[Dgj_K1QPNfu]</a></p>
+      </div>
+      <div class="two">
+        <div class="panel" id="scrollTrap"></div>
+        <div class="panel" id="folderTabs"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="dfoot wrap">
+    <p>Every example is live CSS/JS — inspect it. Numbers come from the reels; attribution on each section.</p>
+    <p style="opacity:.7">Built from <span id="ftcount">0</span> reels · <a href="/">library</a> · <a href="/playbook.html">playbook</a></p>
+  </footer>
+
+  <div id="toastHost" aria-live="polite"></div>
+  <script type="module" src="/src/demo.js"></script>
+</body>
+</html>

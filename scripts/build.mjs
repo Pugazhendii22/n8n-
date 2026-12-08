@@ -1,5 +1,5 @@
 // Scans content/reels/*.md → public/data.json  (one file per reel; no shared index to conflict on)
-import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
+import { readdir, readFile, writeFile, mkdir, copyFile } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import matter from 'gray-matter';
@@ -10,6 +10,9 @@ const reelsDir = join(root, 'content', 'reels');
 const outDir = join(root, 'public');
 
 const repoMeta = JSON.parse(await readFile(join(outDir, 'repo-meta.json'), 'utf8').catch(() => '{"repos":{}}'));
+// keep the published playbook in sync with the source doc
+await mkdir(outDir, { recursive: true });
+await copyFile(join(root, 'docs', 'UI_DESIGN_PLAYBOOK.md'), join(outDir, 'playbook.md')).catch(() => {});
 const files = (await readdir(reelsDir).catch(() => [])).filter(f => f.endsWith('.md'));
 const reels = [];
 for (const f of files) {
