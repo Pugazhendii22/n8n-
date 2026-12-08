@@ -60,3 +60,33 @@ resolution and cropped read them perfectly.
 That is the strongest argument for the two fixes already proposed:
 1. keep `caption_verbatim` (many of these lists are also pasted in the caption)
 2. verify a numbered overlay by cropping and reading it, rather than relying on the frame sampler
+
+---
+
+## Second pass — all 77 reels watched
+
+Frames now live in the **workspace** (`~/reel-watch/`), never in the repo.
+
+### `DgOqFLYOEJF` — "20 design tips your app NEEDS" — we stored 5, video has 9
+
+Exactly as extracted ✅
+`1 Delete away from Save` · `2 Layer small shadows` · `3 Left-align paragraphs` · `5 Buttons say the action`
+
+Captured but paraphrased:
+`6 Labels above fields` → *"sentence-case labels"* · `7 Regular body text` → *"sentence case"* · `9 Text = half the button` → *"clear CTAs"*
+
+**Missing entirely:**
+- `4 Blue-tint your grays` — neutrals should carry the brand hue
+- `8 Tinted text on color` — coloured text must be tinted, not pure white/black
+- `10 Tight head-line leading` — headline line-height should be tighter than body
+
+So the "20 tips" reel delivered 9 readable items, and we kept roughly 4 accurate + 3 mangled = **7/9, with 2 lost and 3 drifted.**
+
+### Why this keeps happening
+
+Every loss so far sits in the **same place**: a small numbered overlay list in the top-left corner that
+the frame sampler reads inconsistently. Two reels read perfectly at the same size; three did not.
+At full resolution, cropped, every one of them is crisp.
+
+The fix is not "more fps" — it is **read the overlay deliberately**: crop the list region and OCR it,
+because that list *is* the reel's table of contents, and it's the one thing a viewer is meant to screenshot.
