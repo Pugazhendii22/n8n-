@@ -556,7 +556,7 @@ async function init() {
     ['components', 'Components'], ['systems', 'Systems'], ['extra', 'Details']];
   $('#jump').innerHTML = jump.map(([id, n]) => `<a href="#${id}">${n}</a>`).join('');
 
-  $('#dcount').textContent = TEXT.length + BUTTONS.length + NEWBTN.length + TABS.length + MOTION.length + 8;
+  $('#dcount').textContent = document.querySelectorAll('.tile').length;
   try {
     const d = await (await fetch('/data.json', { cache: 'no-cache' })).json();
     $('#rcount').textContent = d.count || 0;
