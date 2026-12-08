@@ -8,7 +8,7 @@ set -euo pipefail
 export PATH="$HOME/.local/share/uv/tools/agent-reach/bin:$PATH"
 FF=$(find "$HOME/.agent-reach" -name 'ffmpeg-linux-x86_64-*' -type f | head -1)
 [ -x "$FF" ] || { echo "ffmpeg not found — run: agent-reach add youtube"; exit 1; }
-OUT="${OUT:-docs/frames}"
+OUT="${OUT:-$HOME/reel-watch}"
 mkdir -p "$OUT"
 for SLUG in "$@"; do
   D="$OUT/$SLUG"; mkdir -p "$D"

@@ -3,7 +3,7 @@
 set -uo pipefail
 export PATH="$HOME/.local/share/uv/tools/agent-reach/bin:$PATH"
 FF=$(find "$HOME/.agent-reach" -name 'ffmpeg-linux-x86_64-*' -type f | head -1)
-OUT="${OUT:-docs/frames}"; mkdir -p "$OUT"
+OUT="${OUT:-$HOME/reel-watch}"; mkdir -p "$OUT"
 one() {
   SLUG="$1"; D="$OUT/$SLUG"; mkdir -p "$D"
   [ -f "$D/contact-sheet.png" ] && { echo "skip $SLUG"; return; }

@@ -2,3 +2,7 @@ node_modules
 dist
 .DS_Store
 preview.html
+
+# working frame captures stay out of the repo
+docs/frames/
+*.mp4
