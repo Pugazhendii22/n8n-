@@ -550,7 +550,9 @@ async function init() {
     });
   });
 
-  const jump = [['text', 'Text'], ['buttons', 'Buttons'], ['buttons-new', 'New'], ['tabs', 'Tabs'], ['motion', 'Motion'],
+  const jump = [['text', 'Text'], ['buttons', 'Buttons'], ['tabs', 'Tabs'], ['patterns', 'Patterns'],
+    ['menus', 'Menus'], ['tips', 'Tips'], ['motion', 'Motion'], ['heroes', 'Heroes'],
+    ['layouts', 'Layouts'], ['slop', 'AI slop'], ['apple', 'Apple'], ['network', 'Network'],
     ['components', 'Components'], ['systems', 'Systems'], ['extra', 'Details']];
   $('#jump').innerHTML = jump.map(([id, n]) => `<a href="#${id}">${n}</a>`).join('');
 
