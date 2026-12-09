@@ -1,0 +1,258 @@
+/* GOLDMINE page — borrows the library's tokens from demo.css.
+   Every visual is a reconstruction of the framework's own logic, not a copied asset. */
+
+.gm-grid{display:grid;align-items:start;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:4px}
+
+/* card */
+.gm{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:border-color var(--dur) var(--ease),background var(--dur) var(--ease)}
+.gm:hover{border-color:var(--line-hi)}
+.gm-top{padding:13px 15px 0}
+.gm-name{font-size:14.5px;font-weight:650;letter-spacing:-.2px;margin:0}
+.gm-num{font-size:10.5px;color:var(--dim);font-variant-numeric:tabular-nums;
+  letter-spacing:.06em;text-transform:uppercase;margin-bottom:3px}
+.gm-steal{padding:5px 15px 0;font-size:12px;color:var(--dim);line-height:1.45;min-height:34px}
+
+/* the demo stage */
+.gm-stage{height:126px;margin:11px 0 0;position:relative;overflow:hidden;
+  background:#14171b;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  display:grid;place-items:center;padding:10px}
+
+/* the prompt line */
+.gm-say{padding:10px 15px 13px;font-size:11.5px;color:#9fb4c7;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+  line-height:1.45;border-top:1px solid transparent}
+.gm-say b{color:var(--accent);font-weight:600}
+.gm-say::before{content:"say: ";color:var(--dim);font-family:inherit}
+
+/* ---------- shared bits inside stages ---------- */
+.st{width:100%;height:100%;display:flex;flex-direction:column;justify-content:center;gap:7px}
+.st-c{width:100%;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
+.tx{font-size:11px;color:var(--text2);line-height:1.35}
+.tx.dim{color:var(--dim)}
+.tx.big{font-size:15px;font-weight:650;letter-spacing:-.3px;color:var(--text)}
+.ln{height:5px;border-radius:3px;background:#2b323b}
+.mock{background:#1b1f25;border:1px solid #2b323b;border-radius:7px;padding:7px 9px;width:100%}
+.mock-ttl{font-size:9.5px;color:var(--dim);margin-bottom:4px;letter-spacing:.03em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:26px;padding:0 11px;
+  border-radius:7px;background:var(--accent);color:#0d1117;font-size:10.5px;font-weight:650;border:0}
+.btn.ghost{background:transparent;border:1px solid var(--line-hi);color:var(--text2)}
+.btn.purple{background:var(--accent2)}
+.chip{font-size:9.5px;padding:2px 7px;border-radius:999px;background:#232830;color:var(--dim);border:1px solid #2f353e}
+.chip.ok{color:var(--ok);border-color:#2f4a3c;background:#16241d}
+.chip.bad{color:var(--bad);border-color:#4a2c2c;background:#241717}
+
+/* 01 Schwartz awareness ladder */
+.aware{display:flex;flex-direction:column;gap:4px;width:100%}
+.aware-row{display:flex;align-items:center;gap:7px;font-size:9.5px;color:var(--dim)}
+.aware-row .dot{width:7px;height:7px;border-radius:50%;background:#333a44;flex:0 0 auto}
+.aware-row.on .dot{background:var(--accent);box-shadow:0 0 0 3px rgba(125,211,252,.14)}
+.aware-row.on{color:var(--text)}
+.aware-copy{font-size:10px;color:var(--text);margin-top:3px;padding-left:14px}
+.aware-copy em{color:var(--accent);font-style:normal}
+
+/* 02 Wiebe voice-of-customer */
+.voc{display:flex;flex-direction:column;gap:5px;width:100%}
+.voc-q{font-size:9.5px;color:var(--dim);border-left:2px solid #333a44;padding-left:7px;font-style:italic}
+.voc-out{font-size:11.5px;color:var(--text);font-weight:600;margin-top:2px}
+.voc-out em{background:rgba(110,231,168,.14);color:var(--ok);font-style:normal;padding:0 3px;border-radius:3px}
+
+/* 03 Sugarman slippery slide */
+.slide{display:flex;flex-direction:column;gap:3px;width:100%}
+.slide-l{font-size:10px;color:var(--text2);padding:3px 7px;background:#1b1f25;border-radius:5px;
+  border-left:2px solid var(--line-hi);transition:all .4s var(--ease)}
+.slide-l:nth-child(2){margin-left:9px}
+.slide-l:nth-child(3){margin-left:18px;border-left-color:var(--accent)}
+.slide-l:last-child{background:rgba(125,211,252,.12);color:var(--accent);font-weight:600}
+
+/* 04 Halbert plain direct */
+.hal{display:flex;flex-direction:column;gap:6px;width:100%}
+.hal-a,.hal-b{font-size:10px;line-height:1.35;border-radius:6px;padding:6px 8px}
+.hal-a{color:var(--dim);background:#1b1f25;text-decoration:line-through;text-decoration-color:#4a2c2c}
+.hal-b{color:var(--text);background:#16241d;border:1px solid #2f4a3c}
+
+/* 05 Ogilvy headline */
+.og{display:flex;flex-direction:column;gap:6px;width:100%;align-items:center}
+.og-h{font-size:12.5px;font-weight:700;color:var(--text);text-align:center;line-height:1.3}
+.og-h em{color:var(--accent);font-style:normal}
+.og-sub{font-size:9.5px;color:var(--dim);text-align:center}
+
+/* 06 Miller hero/guide */
+.miller{display:flex;gap:9px;align-items:flex-start;width:100%}
+.miller-col{flex:1;background:#1b1f25;border:1px solid #2b323b;border-radius:7px;padding:7px}
+.miller-col h6{margin:0 0 5px;font-size:9px;color:var(--dim);text-transform:uppercase;letter-spacing:.06em}
+.miller-col p{margin:0;font-size:9.5px;line-height:1.35;color:var(--text2)}
+.miller-col.win{border-color:#2f4a3c;background:#16241d}
+.miller-col.win h6{color:var(--ok)}
+
+/* 07 Krug scan */
+.krug{width:100%;display:flex;flex-direction:column;gap:4px}
+.krug-h{font-size:12.5px;font-weight:700;color:var(--text)}
+.krug-b{display:inline-flex;align-items:center;gap:5px;font-size:9.5px;color:var(--ok)}
+.krug-b::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--ok);
+  display:inline-block;mask:radial-gradient(circle at 50% 50%,#000 55%,transparent 56%)}
+
+/* 08 Nielsen F-pattern */
+.fpat{width:100%;display:flex;flex-direction:column;gap:5px}
+.fpat-row{display:flex;gap:4px;align-items:center}
+.fpat-row .w{height:6px;border-radius:3px;background:rgba(167,139,250,.55)}
+.fpat-row .w.o{background:#2b323b}
+.fpat-cap{font-size:9px;color:var(--dim);margin-top:2px}
+
+/* 09 Gardner attention ratio */
+.ratio{width:100%;display:flex;flex-direction:column;gap:6px;align-items:center}
+.ratio-score{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-1px}
+.ratio-score.good{color:var(--ok)}
+.ratio-score.bad{color:var(--bad)}
+.ratio-lbl{font-size:9.5px;color:var(--dim);text-align:center}
+.ratio-bar{width:100%;height:6px;border-radius:3px;background:#2b323b;overflow:hidden;display:flex}
+.ratio-bar i{display:block;height:100%}
+
+/* 10 Dunford positioning */
+.dun{width:100%;display:flex;flex-direction:column;gap:5px}
+.dun-row{display:flex;gap:6px;font-size:9.5px;text-align:left}
+.dun-k{color:var(--dim);flex:0 0 52px}
+.dun-v{color:var(--text);flex:1}
+
+/* 11 Laja ResearchXL */
+.laja{width:100%;display:flex;flex-direction:column;gap:3px}
+.laja-step{display:flex;align-items:center;gap:6px;font-size:9.5px;color:var(--dim)}
+.laja-step i{width:13px;height:13px;border-radius:50%;border:1.5px solid #3a424d;display:grid;place-items:center;
+  font-size:8px;font-style:normal;flex:0 0 auto;color:var(--dim)}
+.laja-step.on{color:var(--text)}
+.laja-step.on i{border-color:var(--accent);background:rgba(125,211,252,.16);color:var(--accent)}
+
+/* 12 Goward LIFT */
+.lift{width:100%;display:flex;flex-direction:column;gap:4px}
+.lift-row{display:grid;grid-template-columns:44px 1fr 26px;gap:6px;align-items:center;font-size:9px;color:var(--dim)}
+.lift-bar{height:5px;border-radius:3px;background:#2b323b;overflow:hidden}
+.lift-bar i{display:block;height:100%;background:var(--accent2)}
+
+/* 13 Talia Wolf emotion */
+.emo{width:100%;display:flex;flex-direction:column;gap:7px;align-items:center}
+.emo-a{font-size:10px;color:var(--dim);text-align:center}
+.emo-b{font-size:12px;font-weight:650;color:var(--text);text-align:center;line-height:1.3}
+.emo-b span{color:var(--accent2)}
+.emo-face{font-size:19px;line-height:1}
+
+/* 14 Hormozi value equation */
+.horm{width:100%;display:flex;flex-direction:column;gap:5px}
+.horm-eq{display:flex;align-items:center;justify-content:center;gap:5px;font-size:10px;color:var(--text2);
+  font-family:ui-monospace,Menlo,monospace}
+.horm-eq b{color:var(--accent);font-weight:700}
+.horm-eq .frac{display:inline-flex;flex-direction:column;line-height:1.1;font-size:8.5px;text-align:center}
+.horm-eq .frac span:first-child{border-bottom:1px solid #3a424d;padding-bottom:1px}
+
+/* 15 Eisenberg persuasion architecture */
+.eis{width:100%;display:flex;flex-direction:row;align-items:center;gap:0}
+.eis-node{flex:1;text-align:center;font-size:8.5px;color:var(--dim);position:relative;padding:5px 2px}
+.eis-node::before{content:"";display:block;width:100%;height:2px;background:#2b323b;margin-bottom:5px}
+.eis-node.on{color:var(--accent)}
+.eis-node.on::before{background:var(--accent)}
+
+/* 16 Cialdini */
+.cial{width:100%;display:flex;flex-direction:column;gap:6px}
+.cial-btn{display:flex;align-items:center;justify-content:space-between;gap:8px;
+  background:#1b1f25;border:1px solid #2b323b;border-radius:7px;padding:7px 9px}
+.cial-p{font-size:9px;color:var(--ok);display:flex;align-items:center;gap:4px}
+.cial-p::before{content:"★";color:var(--ok)}
+
+/* 17 Fogg B=MAP */
+.fogg{width:100%;display:flex;flex-direction:column;gap:5px;align-items:center}
+.fogg-eq{font-family:ui-monospace,Menlo,monospace;font-size:10.5px;color:var(--text2)}
+.fogg-eq b{color:var(--accent2);font-weight:700}
+.fogg-slot{display:flex;gap:5px;margin-top:1px}
+.fogg-slot span{font-size:8.5px;padding:2px 6px;border-radius:999px;border:1px solid #2f353e;color:var(--dim)}
+.fogg-slot span.on{border-color:var(--ok);color:var(--ok);background:#16241d}
+
+/* 18 Sutherland alchemy */
+.suth{width:100%;display:grid;grid-template-columns:1fr auto 1fr;gap:7px;align-items:center}
+.suth-card{background:#1b1f25;border:1px solid #2b323b;border-radius:7px;padding:6px 7px;font-size:9px;
+  color:var(--text2);line-height:1.3;text-align:center}
+.suth-card.win{border-color:#3f3a5e;background:#1a1727;color:var(--accent2)}
+.suth-mid{font-size:13px;color:var(--dim)}
+
+/* 19 Kahneman loss aversion */
+.kahn{width:100%;display:flex;gap:7px}
+.kahn-a,.kahn-b{flex:1;border-radius:7px;padding:7px;font-size:9px;line-height:1.35;text-align:center}
+.kahn-a{background:#1b1f25;border:1px solid #2b323b;color:var(--dim)}
+.kahn-b{background:#241717;border:1px solid #4a2c2c;color:var(--bad);font-weight:600}
+.kahn-b b{display:block;font-size:13px;margin-top:2px}
+
+/* 20 Eyal hook */
+.hook{width:100%;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;text-align:center}
+.eis-node{min-width:0}
+.hook-n{font-size:8px;color:var(--dim);padding:5px 2px;border-radius:5px;background:#1b1f25;border:1px solid #2b323b}
+.hook-n.on{color:var(--accent);border-color:var(--accent);background:rgba(125,211,252,.1)}
+
+/* 21 Levesque quiz funnel */
+.quiz{width:100%;display:flex;flex-direction:column;gap:5px}
+.quiz-q{font-size:10px;color:var(--text);font-weight:600}
+.quiz-opts{display:flex;gap:4px;flex-wrap:wrap}
+.quiz-opts span{font-size:8.5px;padding:3px 6px;border-radius:5px;background:#1b1f25;
+  border:1px solid #2b323b;color:var(--dim)}
+.quiz-opts span.pick{border-color:var(--accent2);color:var(--accent2);background:#1a1727}
+.quiz-out{font-size:9px;color:var(--ok)}
+
+/* 22 Wroblewski form */
+.form{width:100%;display:flex;flex-direction:column;gap:4px}
+.form-row{display:flex;gap:5px;align-items:center}
+.form-inp{flex:1;height:20px;border-radius:5px;background:#1b1f25;border:1px solid #2b323b;
+  display:flex;align-items:center;padding:0 6px;font-size:8.5px;color:var(--dim)}
+.form-lbl{font-size:8.5px;color:var(--dim);width:44px;flex:0 0 auto}
+.form-pct{font-size:9px;color:var(--ok);text-align:right}
+
+/* 23 Baymard checkout */
+.bay{width:100%;display:flex;flex-direction:column;gap:4px}
+.bay-step{display:flex;align-items:center;gap:6px;font-size:9px;color:var(--dim)}
+.bay-step .n{width:14px;height:14px;border-radius:4px;background:#232830;display:grid;place-items:center;
+  font-size:8px;color:var(--dim);flex:0 0 auto}
+.bay-step.on .n{background:var(--ok);color:#0d1117;font-weight:700}
+.bay-step.on{color:var(--text2)}
+.bay-note{font-size:8.5px;color:var(--dim);padding-left:20px}
+
+/* 24 Jarrett fewer questions */
+.jar{width:100%;display:flex;flex-direction:column;gap:3px}
+.jar-q{font-size:9px;color:var(--dim);display:flex;align-items:center;gap:5px}
+.jar-q.cut{opacity:.45}
+.jar-q.cut span{text-decoration:line-through;text-decoration-color:#4a2c2c}
+.jar-q.keep span{color:var(--text)}
+.jar-q .tag{font-size:7.5px;padding:1px 4px;border-radius:3px;background:#232830;color:var(--dim);
+  border:1px solid #2f353e;flex:0 0 auto}
+.jar-q.keep .tag{color:var(--ok);border-color:#2f4a3c}
+
+/* 25 Havice research questions */
+.hav{width:100%;display:flex;flex-direction:column;gap:4px}
+.hav-q{font-size:9px;color:var(--text2);display:flex;gap:5px;align-items:flex-start}
+.hav-q::before{content:"?";color:var(--accent2);font-weight:700;flex:0 0 auto}
+.hav-note{font-size:8.5px;color:var(--dim);margin-top:1px}
+
+/* prompt blocks */
+.gm-prompt{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.gm-promptbar{display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:9px 13px;border-bottom:1px solid var(--line);font-size:11.5px;color:var(--dim);
+  text-transform:uppercase;letter-spacing:.06em}
+.gm-copy{min-height:28px;padding:0 11px;border-radius:7px;background:var(--panel2);
+  border:1px solid var(--line-hi);color:var(--text2);font-size:11px;cursor:pointer;
+  transition:all var(--dur) var(--ease)}
+.gm-copy:hover{border-color:var(--accent);color:var(--accent)}
+.gm-copy:active{transform:scale(.96)}
+.gm-copy.done{color:var(--ok);border-color:#2f4a3c}
+.gm-prompt pre{margin:0;padding:14px 16px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+  font-size:12px;line-height:1.6;color:#c9d6e2;white-space:pre-wrap;word-break:break-word}
+
+.gm-foot{padding:34px 0 60px;border-top:1px solid var(--line);margin-top:40px;font-size:12.5px;color:var(--dim)}
+.gm-foot p{margin:0 0 6px}
+
+@media (max-width:640px){
+  .gm-stage{height:132px}
+  .two{grid-template-columns:1fr}
+}
+
+/* demo.css sets .sec{padding:46px 0 10px} which zeroes .wrap's side padding */
+#sections.sec, section.sec.wrap{padding-left:22px;padding-right:22px}
+@media (max-width:640px){
+  #sections .sec, section.sec.wrap{padding-left:16px;padding-right:16px}
+  .gm-say{display:none}
+  .gm-say.open{display:block}
+}
