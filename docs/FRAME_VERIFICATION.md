@@ -90,3 +90,44 @@ At full resolution, cropped, every one of them is crisp.
 
 The fix is not "more fps" — it is **read the overlay deliberately**: crop the list region and OCR it,
 because that list *is* the reel's table of contents, and it's the one thing a viewer is meant to screenshot.
+
+---
+
+## Third pass — reels 78–92 (all 92 now watched)
+
+Frames in the workspace only (`~/reel-watch/`), never committed.
+
+### New arrivals verified faithful
+
+| Reel | Verdict |
+|---|---|
+| `DgslyvPszKp` — 20 Signs a Design Is AI Slop | **20/20 exact.** Read from frames at 5× crop and compared item by item against the stored inventory: Arrows on every button · Little dots between words · Overusing eyebrows · Cream backgrounds · One italic word in the headline · Sparkle icons · Everything in a card · The word quiet · Numbered sections · Pulsing green dots · Blurry glows behind the hero · Instrument Serif · Colored left borders · Three icon cards in a row · Pills above the headline · The word real · Made up stats · Two word sentences · Sections fading on a scroll · Dithering. Matches word for word. |
+| `DgseEwMNiLm` — Create Motion Graphics with Claude Skills | **Faithful.** A walkthrough, not a listicle: drop `SKILL.md` into Claude → brief → `storyboard.png` → `scene.ts` / `motion.ts` / `render.ts` → 4K video rendered locally. Artifacts on screen match the stored inventory. |
+| `Dgtc-m0Iv62` — Automated B2B Lead Gen with Sellbird and Claude | **Faithful.** 166 inventory items captured including the repo handle `ethanplusai/sellbird`, `v0.5.0`, and the six-step flow (Find companies · Learn why they'd buy · Find who decides · Check the address · Write and send). |
+
+### Correction: two of my own claims were wrong
+
+While auditing I twice claimed reels were missing their lists. Both were **my error**, not the pipeline's:
+
+1. `DgslyvPszKp` — I said it stored "4 summary blobs and zero verbatim items". A correct read of `public/data.json` shows **21 inventory items**, all 20 plus the title. My grep targeted `^## Inventory` in the raw `.md`, but that heading is **escaped inside the `html` JSON string** (`\n<h2>Inventory…`), so it never matched.
+2. An earlier version of the same audit reported "38 of 38 listicles have zero items" — that was the same broken regex announcing a total failure. The real number is **5**.
+
+### Real state of list coverage
+
+Measured against `public/data.json` (92 reels):
+
+- **77 of 92 reels** carry a verbatim on-screen inventory
+- **37 reels** have a quantity in the title (true listicles)
+- **5 of those have zero items captured** — all pre-existing, none from this batch:
+
+| Reel | Title | Promised |
+|---|---|---|
+| `De-D3TxhKCs` | 20 UI Tips to Fix App Design | 20 |
+| `Dc1teXQSV43` | 10 Ways Your App Gets Sued | 10 |
+| `DgY9I6Lp9Ui` | 7 GitHub Repos for AI Agents | 7 |
+| `DgZyHNIxHI8` | 6 Types of Pop-ups and When to Use Them | 6 |
+| `DbNeOBwOT4P` | Top 3 UI Libraries for Vibecodes | 3 |
+
+### Lesson
+
+Three times now I have declared an extraction wrong on the strength of a bad query. Each time the frames were the arbiter. **Verify against the built data and the frames; never against a regex on escaped JSON.**
