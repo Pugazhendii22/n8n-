@@ -131,3 +131,48 @@ Measured against `public/data.json` (92 reels):
 ### Lesson
 
 Three times now I have declared an extraction wrong on the strength of a bad query. Each time the frames were the arbiter. **Verify against the built data and the frames; never against a regex on escaped JSON.**
+
+---
+
+## Fourth pass — reels 93–100 (sandbox reset recovered)
+
+The workspace sandbox was reset mid-session: `.git`, `yt-dlp` and `ffmpeg` were all lost, and the
+working copy reverted to 77 reels. Recovered by re-cloning from GitHub and reinstalling tooling
+(`pip install --user yt-dlp imageio-ffmpeg`). Repo was unharmed — the pipeline had pushed 8 more
+reels while this was happening.
+
+### Watch coverage: 99 of 100
+
+All but one reel was downloaded and sheeted. `Dga2HgToknp` (Free Open-Source Google Workspace
+Alternative) is blocked: Instagram returns `HTTP 429` for it specifically, across 5 attempts
+spanning ~30 minutes. Its extraction (5 key points, 105 inventory items) is from the pipeline,
+**not** frame-verified.
+
+### First-time capture problem worth knowing
+
+After the reset, **20 consecutive downloads failed with `429 Too Many Requests`**. The cause was
+bursting: `watch_many.sh` runs 4 in parallel, and Instagram rate-limits the IP. The block also
+survived 12-second spacing and a changed User-Agent — it needed a ~4 minute cooldown.
+
+**Fixed policy:** sequential downloads, 20 s apart. 31 of 33 succeeded on the first sequential run.
+Never parallelise Instagram downloads.
+
+### Verified faithful
+
+| Reel | Check |
+|---|---|
+| `Dgh-dyGhjmM` — Claude Design Skills Ranked | Tier list S/A/B/C/D. Stored inventory has all four subject skills (`UI UX Pro Max`, `No skill`, `Taste skill`, `Hallmark`, plus `Impeccable` and `frontend-design`) and the ranking framing. Faithful. |
+| `DgvonVUPegQ` — Psychology Facts in UX Design | On-screen facts match the 7 key points one-for-one: rounded corners feel approachable · people like personal stats · snappy micro-animations · less on screen = clearer · design system underneath · clear error handling · load speed sets perceived quality. |
+
+### Inventory coverage after this batch (100 reels)
+
+```
+with a verbatim list : 83
+zero items           : 17
+```
+
+Reels with zero inventory are almost all **non-listicles** — tool reviews, single-concept explainers,
+"Avoid AI Detection", "DeerFlow", "Raea" — where there is no numbered list on screen to capture.
+The genuine listicles still missing their list remain the five identified earlier
+(`De-D3TxhKCs`, `Dc1teXQSV43`, `DgY9I6Lp9Ui`, `DgZyHNIxHI8`, `DbNeOBwOT4P`), all of which now
+have sheets and can be recovered from frames.

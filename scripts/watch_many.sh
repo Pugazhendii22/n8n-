@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Download + contact-sheet a batch of reels, in parallel, then drop the videos.
 set -uo pipefail
-export PATH="$HOME/.local/share/uv/tools/agent-reach/bin:$PATH"
-FF=$(find "$HOME/.agent-reach" -name 'ffmpeg-linux-x86_64-*' -type f | head -1)
+export PATH="$HOME/.local/bin:$PATH"
+FF=$(python3 -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")
 OUT="${OUT:-$HOME/reel-watch}"; mkdir -p "$OUT"
 one() {
   SLUG="$1"; D="$OUT/$SLUG"; mkdir -p "$D"
