@@ -176,3 +176,63 @@ Reels with zero inventory are almost all **non-listicles** — tool reviews, sin
 The genuine listicles still missing their list remain the five identified earlier
 (`De-D3TxhKCs`, `Dc1teXQSV43`, `DgY9I6Lp9Ui`, `DgZyHNIxHI8`, `DbNeOBwOT4P`), all of which now
 have sheets and can be recovered from frames.
+
+---
+
+## Fifth pass — reels 101–116
+
+Sandbox reset again mid-session (`.git`, `yt-dlp`, `ffmpeg`, `node_modules` all lost; working copy
+back to 77 reels). Recovered by re-cloning; repo itself had **116 reels** — the pipeline had pushed
+16 more. Reinstalled tooling and re-watched.
+
+**Watch coverage: 115 / 116.** The blocker is still `Dga2HgToknp` (Free Open-Source Google Workspace
+Alternative), which returns `HTTP 429` every time — now ~10 failed attempts across two sessions.
+Its data is pipeline-only, not frame-verified.
+
+### All 16 new reels carry inventory
+
+```
+DfQIC9zj2Oj  27   Google Artemis: Open Source Android AI Agent
+Dg07Tf7uoBH  78   Create a Human-Voice Claude Skill
+Dg0OYA3I1ku   9   Google Harness 2: Self-Improving AI Agents
+Dg29Sg_sWhZ  34   Find LinkedIn Customers with Claude & MCP
+Dg2QtK9tMyg  24   Win Competitor Customers Using Claude SEO Plugin
+Dg3XFGfJTTt  22   Geofenced Loyalty Passes via Apple Wallet
+Dg43qZMvsVB  35   Google Open-Sources 6 Agent Design Skills
+Dg5fN50hcEV   9   Find-skills: The Ultimate Claude Skill Finder
+DgR6vLDtIRn  11   Understanding User Behavior with PostHog
+DgSTczBgyoc   3   Improve Website Conversions with Microsoft Clarity
+DghD97Ki8Fv   9   Protect Apps from AI Reverse Engineering
+DgxG_4_hYP1  42   5 Claude Moves for Advanced SEO
+DgxpVzBhYix  24   seamlessly switch AI models with Morphy
+DgyUiI6Biqp   5   How Google Uses Vector Embeddings for SEO
+Dgz2eUQxgoA  11   Viral GitHub Repo for AI Coding Agents
+DgzG649NdH2  24   Accelerate Python Apps 116x with Rust and Claude
+```
+
+### Verified faithful
+
+- **`DgxG_4_hYP1` — 5 Claude Moves for Advanced SEO.** All five moves captured verbatim
+  (`Move 1: BUYING INTENT KEYWORDS`, `Move 2: BACKLINK EXCHANGE`, `Move 3: INTERNAL LINK MAP`,
+  `Move 4: TOPICAL AUTHORITY`, plus the plugin install) along with the Zyppy 23M-link study figure.
+
+### Real gap found: `DgsgGlkvYWe` — 3 AI Skills for UX Designers
+
+The three skill **titles** are the reel's core content and they are **not in the verbatim
+inventory**. Frames show:
+
+| Card | On-screen title | Stored |
+|---|---|---|
+| SKILL 01 / 03 | **"show it, don't just say it"** | label only |
+| SKILL 02 / 03 | **"learn to judge what AI gives you"** | label only |
+| SKILL 03 / 03 | **"speak the language of your client"** | label only |
+
+The `summary` and all four `key_points` do state the three skills correctly in paraphrase
+("show working prototypes instead of describing", "critically judge AI outputs", "align design
+conversations with business needs") — so nothing is lost to a reader of the summary. What is
+missing is the creator's exact wording, which is what the verbatim inventory exists to hold.
+
+### Honest note on pattern
+
+Two for two on this batch: the frame check found a title-level omission the pipeline had
+smoothed into a paraphrase. It is not a data corruption, it is a fidelity gap.
